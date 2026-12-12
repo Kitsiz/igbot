@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.igbot-dinleyici</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/PATH/TO/insta-grup-bot/.venv/bin/python</string>
+        <string>/PATH/TO/insta-grup-bot/igbot.py</string>
+        <string>dinle</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/PATH/TO/insta-grup-bot</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+    <key>StandardOutPath</key>
+    <string>/PATH/TO/.igbot/durum/dinleyici-stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/PATH/TO/.igbot/durum/dinleyici-stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/bin:/bin</string>
+    </dict>
+    <key>Umask</key>
+    <integer>63</integer>
+</dict>
+</plist>

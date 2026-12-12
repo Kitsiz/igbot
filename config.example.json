@@ -1,0 +1,47 @@
+{
+  "thread_id": null,
+  "grup": "",
+  "ayiklayici": {
+    "model": "claude-sonnet-5-5",
+    "yol": "claude-code"
+  },
+  "cevapci": {
+    "etkin": false,
+    "thread_id": "ARKADAS_GRUBU_THREAD_ID",
+    "model": "claude-sonnet-5-5",
+    "yol": "claude-code",
+    "claude_efor": "medium",
+    "aralik_sn": 120,
+    "akilli": true,
+    "aktif_aralik_sn": 60,
+    "sessiz_aralik_sn": 300,
+    "aktif_pencere_dk": 10,
+    "gece_baslangic": 2,
+    "gece_bitis": 8,
+    "gece_aktif_aralik_sn": 300,
+    "gece_sessiz_aralik_sn": 600,
+    "yedek_aralik_sn": 300,
+    "grup_10dk_siniri": 5,
+    "gun_siniri": 40,
+    "kisi_aralik_sn": 20,
+    "grup_hafiza": false,
+    "kisi_kartlari": false,
+    "gun_baglami": false,
+    "web_arama": false,
+    "kurucu": "",
+    "kurucu_ad": "",
+    "persona": "",
+    "ozel_hitaplar": {},
+    "sohbet": {
+      "acici": false,
+      "katil": false,
+      "yanita_cevap": false
+    }
+  },
+  "resimler": {
+    "etkin": true,
+    "kontrol_en_fazla": 10,
+    "cevap_en_fazla": 6,
+    "okul_taze_en_fazla": 4
+  }
+}

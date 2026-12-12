@@ -1,0 +1,33 @@
+# Python / ortam
+.venv/
+venv/
+__pycache__/
+*.pyc
+.tmp/
+node_modules/
+dist/
+.DS_Store
+
+# Gizli bilgiler ve canlı durum — ASLA commit etme
+.env
+.env.*
+config.json
+!config.example.json
+persona.md
+ders-programi.md
+durum/
+gizli/
+secrets/
+sessions/
+*session*.json
+*.cookie*
+*cerez*.json
+cursor.json
+*-hafiza*.json
+kisi-kartlari.json
+okul-bilgi.json
+gun-*.json
+cevapci-*.json
+*.log
+*.pem
+*.key

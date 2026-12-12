@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.igbot-cevapci</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/PATH/TO/insta-grup-bot/.venv/bin/python</string>
+        <string>/PATH/TO/insta-grup-bot/igbot.py</string>
+        <string>cevapla</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/PATH/TO/insta-grup-bot</string>
+    <key>StartInterval</key>
+    <integer>120</integer>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>/PATH/TO/.igbot/durum/launchd-stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/PATH/TO/.igbot/durum/launchd-stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/bin:/bin</string>
+    </dict>
+    <key>Umask</key>
+    <integer>63</integer>
+</dict>
+</plist>
